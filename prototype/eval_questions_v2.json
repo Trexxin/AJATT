@@ -1,0 +1,1900 @@
+[
+  {
+    "id": "c01",
+    "set": "core",
+    "split": "test",
+    "question": "What happened when Khatzumoto went fully monolingual in Chinese?",
+    "ground_truth": "It felt liberating. Learning a language through another language is mentally burdensome because you keep translating in your head.",
+    "gold_slugs": [
+      "chinese-project-notes-2-went-monolingual"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c02",
+    "set": "core",
+    "split": "test",
+    "question": "How do you read a Japanese postal address out loud?",
+    "ground_truth": "The postal mark is read yuubin bangou, 0 can be read maru, the dash between digit groups is read no, and a written ban is usually read banchi.",
+    "gold_slugs": [
+      "how-to-read-out-the-things-that-arent-written-in-japanese-postal-addresses"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c03",
+    "set": "core",
+    "split": "test",
+    "question": "Has following AJATT principles changed people's lives outside of Japanese?",
+    "ground_truth": "Yes. Forum members describe using the same small, tracked, consistent increments for things like exercise.",
+    "gold_slugs": [
+      "improving-your-life-through-japanese"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c04",
+    "set": "core",
+    "split": "test",
+    "question": "What is the one true secret to being happy, productive and sane?",
+    "ground_truth": "While you are doing one thing, never think about all the other things you aren't doing.",
+    "gold_slugs": [
+      "the-one-true-secret-to-being-happy-productive-and-sane-forever"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c05",
+    "set": "core",
+    "split": "test",
+    "question": "Why do MCDs turn into output faster than sentence cards?",
+    "ground_truth": "Sentence cards are passive and MCDs are active, a deeper form of practice, so they convert into output faster and more accurately.",
+    "gold_slugs": [
+      "what-is-it-about-these-mcds-part-4-the-active-output"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c06",
+    "set": "core",
+    "split": "test",
+    "question": "Why is a four-year-old native speaker better at Japanese than someone who studied it for four years in college?",
+    "ground_truth": "A native four-year-old has spent about 40,000 hours listening to the language, far more than four years of college classes give. The difference is hours, not talent.",
+    "gold_slugs": [
+      "cute-girls-mathematics-language"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c07",
+    "set": "core",
+    "split": "test",
+    "question": "Can I learn Japanese on the side while going about business as usual?",
+    "ground_truth": "No. Japanese has to be the center of your life, with the minimum necessary done for everything else.",
+    "gold_slugs": [
+      "make-japanese-the-center-of-your-life-the-only-time-you-have-is-the-time-you-make"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c08",
+    "set": "core",
+    "split": "test",
+    "question": "How do I learn several languages at the same time?",
+    "ground_truth": "Khatzumoto says he doesn't know how. Everything he writes is about saturating in one language. He is open to it being possible, and laddering is a way to keep one language while starting the next.",
+    "gold_slugs": [
+      "how-do-i-learn-500-languages-at-once",
+      "surely-one-could-learn-multiple-languages-at-once",
+      "how-to-learn-multiple-languages-without-getting-confused-the-laddering-method"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c09",
+    "set": "core",
+    "split": "test",
+    "question": "Why does AJATT say grammar is only useful after the fact?",
+    "ground_truth": "Grammar is a tool for describing language that has already been written and spoken. It explains the past but predicts badly, and it keeps changing.",
+    "gold_slugs": [
+      "on-grammar"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c10",
+    "set": "core",
+    "split": "test",
+    "question": "How should I handle a bad experience with a Japanese person?",
+    "ground_truth": "Love groups, hate individuals. Keep a bad experience attached to the specific person and situation and don't generalize it.",
+    "gold_slugs": [
+      "how-to-hate-correctly"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c11",
+    "set": "core",
+    "split": "test",
+    "question": "What is the Read More or Die contest?",
+    "ground_truth": "An extensive reading contest for foreign-language learners, also called the tadoku contest, started by an AJATT reader.",
+    "gold_slugs": [
+      "read-more-or-die-readmod多読-a-foreign-language-extensive-reading-contest-2013-edition",
+      "read-more-or-die-readmod多読-a-foreign-language-extensive-reading-contest-2014-edition"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c12",
+    "set": "core",
+    "split": "test",
+    "question": "What if I don't have a knack for languages?",
+    "ground_truth": "Whether you have the knack is not yours to decide. Your job is to do the things that raise your odds of success.",
+    "gold_slugs": [
+      "thats-not-your-job"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c13",
+    "set": "core",
+    "split": "test",
+    "question": "Why does AJATT say you're a logistics officer and not a learner?",
+    "ground_truth": "You get good at Japanese by getting used to it, and you get used to whatever is in your environment. Your job is to keep Japanese flowing to your eyes and ears.",
+    "gold_slugs": [
+      "youre-not-a-learner-youre-a-logistics-officer"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c14",
+    "set": "core",
+    "split": "test",
+    "question": "What does a Lazy Kanji card look like?",
+    "ground_truth": "The kanji goes on the front. The back has the keyword plus extras like example words, stories and readings. You still write the kanji out once per rep.",
+    "gold_slugs": [
+      "12-free-lazy-kanji-example-cards",
+      "lazy-kanji-cards-a-new-srs-card-format"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c15",
+    "set": "core",
+    "split": "test",
+    "question": "Why do I need a system to learn Japanese?",
+    "ground_truth": "Literacy came from a system, not from discipline, character or kanji genes. Schools hand out lists and tests but no method.",
+    "gold_slugs": [
+      "the-search-for-the-system-how-i-found-one-why-you-need-one"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c16",
+    "set": "core",
+    "split": "test",
+    "question": "Why is hedonistic learning good for you?",
+    "ground_truth": "If the process is miserable then your life is miserable, and no milestone makes up for that.",
+    "gold_slugs": [
+      "why-is-hedonistic-learning-good-for-you"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c17",
+    "set": "core",
+    "split": "test",
+    "question": "What are the circle of concern and the circle of control in vocabulary learning?",
+    "ground_truth": "The circle of concern is every word you worry about, basically the whole language. The circle of control is the words you know or can pick up right now. Focus on the circle of control and it grows.",
+    "gold_slugs": [
+      "vocabulary-expansion-circle-of-concern-circle-of-control"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c18",
+    "set": "core",
+    "split": "test",
+    "question": "Has anyone used the AJATT method to learn German?",
+    "ground_truth": "Yes. A reader named Jamie reports chatting and writing emails in German after three months of immersion and SRS sentences.",
+    "gold_slugs": [
+      "you-are-what-you-eat-you-write-what-you-read-you-speak-what-you-hear"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c19",
+    "set": "core",
+    "split": "test",
+    "question": "Should I spend money on Japanese books?",
+    "ground_truth": "Yes. Getting used to a language without buying books is like going to college without buying books.",
+    "gold_slugs": [
+      "you-cant-afford-not-to-buy-books"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c20",
+    "set": "core",
+    "split": "test",
+    "question": "Should I delete everything and start over with a clean slate?",
+    "ground_truth": "No. Wiping the slate throws away your past work and feeds a binge and purge cycle, like New Year's resolutions. Keep what you have and carry on.",
+    "gold_slugs": [
+      "dont-start-clean-start-dirty-why-a-clean-slate-is-bad-for-you-and-what-to-do-about-it"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c21",
+    "set": "core",
+    "split": "test",
+    "question": "What is the difference between practice time and game time?",
+    "ground_truth": "It is practice time when the other person has the time and the will to correct you, so be humble and look for weaknesses. Otherwise it is game time, so use what you know and act confident.",
+    "gold_slugs": [
+      "practice-time-game-time"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c22",
+    "set": "core",
+    "split": "test",
+    "question": "Isn't real Japanese too hard for beginners?",
+    "ground_truth": "No. Learner audio is so contrived that people who use it have trouble with Japanese as it is really spoken.",
+    "gold_slugs": [
+      "isnt-real-japanese-too-hard-for-beginners"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c23",
+    "set": "core",
+    "split": "test",
+    "question": "When should I delete a card from my SRS deck?",
+    "ground_truth": "Delete a card as soon as it feels like a chore, without second-guessing. Bad cards are what make a deck stop being fun.",
+    "gold_slugs": [
+      "deletions",
+      "srs-how-not-to-delete-cards"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c24",
+    "set": "core",
+    "split": "test",
+    "question": "Why is writing a kanji out over and over a bad way to remember it?",
+    "ground_truth": "Writing a character out endlessly is brutal and ineffective. An SRS schedules the reviews so you can learn in a practical amount of time.",
+    "gold_slugs": [
+      "what-is-an-srs-2"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c25",
+    "set": "core",
+    "split": "test",
+    "question": "How do I make the most of a visit to Japan?",
+    "ground_truth": "The advice covers people, things and attitude, starting with arriving with a network of safe contacts such as friends, a host family, classmates or coworkers.",
+    "gold_slugs": [
+      "how-to-make-the-most-of-a-visit-to-japanor-any-other-country"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c26",
+    "set": "core",
+    "split": "test",
+    "question": "How do I learn songs using an SRS?",
+    "ground_truth": "Split the song into 10 to 30 second clips with about 5 seconds of overlap. Put a line of lyrics on the front of the card and the audio clip on the back.",
+    "gold_slugs": [
+      "learning-songs-using-the-srs-my-current-method"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c27",
+    "set": "core",
+    "split": "test",
+    "question": "Do we still need teachers?",
+    "ground_truth": "Yes. School is what we don't need. The teacher who only hands out information is obsolete, but a guide who tells you what to ignore will always be needed.",
+    "gold_slugs": [
+      "teaching-is-dead-long-live-teaching-why-school-sucks-but-some-teachers-dont"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c28",
+    "set": "core",
+    "split": "test",
+    "question": "What should I prioritize if I can't do everything in Japanese?",
+    "ground_truth": "Prioritize your ears. Keep Japanese audio playing even when your eyes have to be on English.",
+    "gold_slugs": [
+      "immersion-strategy-your-ears-are-sacred"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c29",
+    "set": "core",
+    "split": "test",
+    "question": "How do I overcome burnout?",
+    "ground_truth": "The post treats kanji burnout and sentence burnout separately. The kanji still have to be learned, so don't push them to the side.",
+    "gold_slugs": [
+      "strategies-for-overcoming-burnout",
+      "massive-turnover"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c30",
+    "set": "core",
+    "split": "test",
+    "question": "How do I learn and review kanji using an SRS?",
+    "ground_truth": "The front has the keyword and the mnemonic story. The back has the kanji itself.",
+    "gold_slugs": [
+      "how-to-learn-kanji-using-an-srs"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c31",
+    "set": "core",
+    "split": "test",
+    "question": "What is randomized timeboxing?",
+    "ground_truth": "Games are fun because of their structure and their element of surprise, not their graphics or content. Randomized timeboxing brings that structure to real tasks.",
+    "gold_slugs": [
+      "how-to-gamify-real-life-using-only-two-dollars-worth-of-new-tools"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c32",
+    "set": "core",
+    "split": "test",
+    "question": "What does coverage mean in Surusu's stats?",
+    "ground_truth": "Coverage is the percentage of cards in the deck that have had reps done on them.",
+    "gold_slugs": [
+      "surusu-stats-definitions"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c33",
+    "set": "core",
+    "split": "test",
+    "question": "What is double-barrelled listening?",
+    "ground_truth": "Wearing an earphone from one device in one ear and an earphone from another device in the other, each playing different audio.",
+    "gold_slugs": [
+      "what-would-happen-if-you-went-mad-like-sparta-and-started-immersing-like-a-time-vampire-killing-terminator-robot"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c34",
+    "set": "core",
+    "split": "test",
+    "question": "When did Momoko first dream in Japanese?",
+    "ground_truth": "After watching nine episodes of a Japanese drama in a row, about six hours of listening.",
+    "gold_slugs": [
+      "momokos-musings-dreaming-in-japanese-for-the-first-time"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c35",
+    "set": "core",
+    "split": "test",
+    "question": "What Japanese bands does Khatzumoto recommend?",
+    "ground_truth": "He lists bands he likes, many of them hip-hop or hip-hop based, such as Rip Slyme.",
+    "gold_slugs": [
+      "japanese-bands-the-list",
+      "japanese-bands-the-list-2",
+      "the-best-japanese-bands"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c36",
+    "set": "core",
+    "split": "test",
+    "question": "Why should I stop trying to score three-pointers?",
+    "ground_truth": "Work below your means and go for the easy lay-up. Excellence comes from rejecting perfection.",
+    "gold_slugs": [
+      "why-dont-you-stop-trying-to-score-three-pointers"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c37",
+    "set": "core",
+    "split": "test",
+    "question": "Do I have to learn Japanese?",
+    "ground_truth": "No. Japanese isn't important and nobody has to learn it. It is a game you play for fun, so drop the guilt.",
+    "gold_slugs": [
+      "japanese-is-useless-and-a-waste-of-time-stop-learning-it"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c38",
+    "set": "core",
+    "split": "test",
+    "question": "Isn't timeboxing just a waste of time?",
+    "ground_truth": "No. Time is easier to divide than tasks, so timeboxing makes large or never-ending tasks small enough to start.",
+    "gold_slugs": [
+      "timeboxing-trilogy-part-7-qa-2-or-isnt-timeboxing-just-a-waste-of-time"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c39",
+    "set": "core",
+    "split": "test",
+    "question": "What is wrong with the way we are taught to read in school?",
+    "ground_truth": "School teaches you to hit every word, never skip or change pace, and read in the order given, with little choice of material.",
+    "gold_slugs": [
+      "why-how-we-read-sucks-and-how-to-fix-it-part-1"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c40",
+    "set": "core",
+    "split": "test",
+    "question": "What is a vague abstract worry?",
+    "ground_truth": "A worry too vague or abstract to have an answer. Nobody can answer it, so it only wastes your time.",
+    "gold_slugs": [
+      "how-to-worry-correctly"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c41",
+    "set": "core",
+    "split": "test",
+    "question": "Do I need to believe in the method for it to work?",
+    "ground_truth": "No. There is nothing to believe in. Treat it like engineering: gather tools, tinker, and keep what works.",
+    "gold_slugs": [
+      "there-is-nothing-to-believe-in"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c42",
+    "set": "core",
+    "split": "test",
+    "question": "Does adding pictures to SRS cards make them too easy?",
+    "ground_truth": "No. Someone with no kanji exposure still couldn't answer the card from the picture. Painless doesn't mean you aren't learning.",
+    "gold_slugs": [
+      "just-because-its-not-painful-that-doesnt-mean-youre-not-learning"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c43",
+    "set": "core",
+    "split": "test",
+    "question": "What is the difference between doing enough and having done enough?",
+    "ground_truth": "Doing a lot today is not the same as having done a lot. Two weeks is too little to expect results, so play the long game and make it a habit.",
+    "gold_slugs": [
+      "doing-enough-and-done-enough"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c44",
+    "set": "core",
+    "split": "test",
+    "question": "Why should I plan my environment and not my day?",
+    "ground_truth": "Don't schedule the day. Keep Japanese within arm's reach everywhere so that whatever you do next is in Japanese.",
+    "gold_slugs": [
+      "dont-plan-your-day-plan-your-environment"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c45",
+    "set": "core",
+    "split": "test",
+    "question": "How does the sentence method work for languages with lots of inflection?",
+    "ground_truth": "No. Take a flat approach: don't try to cover every form, just collect the sentences you come across.",
+    "gold_slugs": [
+      "what-about-languages-with-tons-of-inflection-or-the-world-is-flat"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c46",
+    "set": "core",
+    "split": "test",
+    "question": "What is the 20-second rule?",
+    "ground_truth": "Lower the activation energy by making a habit 20 seconds easier to start, like sleeping in your gym clothes.",
+    "gold_slugs": [
+      "random-linkage-if-you-want-to-go-to-the-gym-sleep-in-your-gym-shoes-activation-energy-the-20-second-rule-and-other-immersion-lessons"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c47",
+    "set": "core",
+    "split": "test",
+    "question": "What is the only part a Japanese sentence needs to be complete?",
+    "ground_truth": "Only the verb. Anything already understood from context can be dropped.",
+    "gold_slugs": [
+      "the-verb-the-beginning-and-the-end-of-a-sentence"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "c48",
+    "set": "core",
+    "split": "test",
+    "question": "How can AJATT guarantee that I will become fluent?",
+    "ground_truth": "It is arithmetic. If you can learn one word, and learn another before forgetting the last, you can learn a language.",
+    "gold_slugs": [
+      "why-i-can-guarantee-you-will-be-fluent-in-japanese"
+    ],
+    "expected_refusal": false
+  },
+  {
+    "id": "p01",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "What was it like to stop using English or Japanese when looking up Chinese words?",
+    "ground_truth": "It felt liberating. Learning a language through another language is mentally burdensome because you keep translating in your head.",
+    "gold_slugs": [
+      "chinese-project-notes-2-went-monolingual"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c01"
+  },
+  {
+    "id": "p02",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "When I say a Japanese zip code, how do I say the zero and the dash?",
+    "ground_truth": "The postal mark is read yuubin bangou, 0 can be read maru, the dash between digit groups is read no, and a written ban is usually read banchi.",
+    "gold_slugs": [
+      "how-to-read-out-the-things-that-arent-written-in-japanese-postal-addresses"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c02"
+  },
+  {
+    "id": "p03",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Can the habits I build studying Japanese help with other things, like exercise?",
+    "ground_truth": "Yes. Forum members describe using the same small, tracked, consistent increments for things like exercise.",
+    "gold_slugs": [
+      "improving-your-life-through-japanese"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c03"
+  },
+  {
+    "id": "p04",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "How do I stop thinking about everything else I could be doing while I study?",
+    "ground_truth": "While you are doing one thing, never think about all the other things you aren't doing.",
+    "gold_slugs": [
+      "the-one-true-secret-to-being-happy-productive-and-sane-forever"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c04"
+  },
+  {
+    "id": "p05",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Why would fill-in-the-blank flashcards help my writing more than cards I only read?",
+    "ground_truth": "Sentence cards are passive and MCDs are active, a deeper form of practice, so they convert into output faster and more accurately.",
+    "gold_slugs": [
+      "what-is-it-about-these-mcds-part-4-the-active-output"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c05"
+  },
+  {
+    "id": "p06",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "How many hours of listening has a small child had compared with a student taking classes?",
+    "ground_truth": "A native four-year-old has spent about 40,000 hours listening to the language, far more than four years of college classes give. The difference is hours, not talent.",
+    "gold_slugs": [
+      "cute-girls-mathematics-language"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c06"
+  },
+  {
+    "id": "p07",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I have a job and school. Is a little Japanese in my spare time enough?",
+    "ground_truth": "No. Japanese has to be the center of your life, with the minimum necessary done for everything else.",
+    "gold_slugs": [
+      "make-japanese-the-center-of-your-life-the-only-time-you-have-is-the-time-you-make"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c07"
+  },
+  {
+    "id": "p08",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I need both Chinese and Japanese quickly. Can I study the two together?",
+    "ground_truth": "Khatzumoto says he doesn't know how. Everything he writes is about saturating in one language. He is open to it being possible, and laddering is a way to keep one language while starting the next.",
+    "gold_slugs": [
+      "how-do-i-learn-500-languages-at-once",
+      "surely-one-could-learn-multiple-languages-at-once",
+      "how-to-learn-multiple-languages-without-getting-confused-the-laddering-method"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c08"
+  },
+  {
+    "id": "p09",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Why can't grammar rules tell me in advance what a correct sentence will be?",
+    "ground_truth": "Grammar is a tool for describing language that has already been written and spoken. It explains the past but predicts badly, and it keeps changing.",
+    "gold_slugs": [
+      "on-grammar"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c09"
+  },
+  {
+    "id": "p10",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Someone was rude to me in Japan and now I'm starting to dislike everyone there. What should I do?",
+    "ground_truth": "Love groups, hate individuals. Keep a bad experience attached to the specific person and situation and don't generalize it.",
+    "gold_slugs": [
+      "how-to-hate-correctly"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c10"
+  },
+  {
+    "id": "p11",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Is there a competition for people who read books in a foreign language?",
+    "ground_truth": "An extensive reading contest for foreign-language learners, also called the tadoku contest, started by an AJATT reader.",
+    "gold_slugs": [
+      "read-more-or-die-readmod多読-a-foreign-language-extensive-reading-contest-2013-edition",
+      "read-more-or-die-readmod多読-a-foreign-language-extensive-reading-contest-2014-edition"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c11"
+  },
+  {
+    "id": "p12",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I think I'm just not talented enough to learn Japanese. Should I give up?",
+    "ground_truth": "Whether you have the knack is not yours to decide. Your job is to do the things that raise your odds of success.",
+    "gold_slugs": [
+      "thats-not-your-job"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c12"
+  },
+  {
+    "id": "p13",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "If I'm not supposed to study Japanese like a school subject, what is my actual job?",
+    "ground_truth": "You get good at Japanese by getting used to it, and you get used to whatever is in your environment. Your job is to keep Japanese flowing to your eyes and ears.",
+    "gold_slugs": [
+      "youre-not-a-learner-youre-a-logistics-officer"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c13"
+  },
+  {
+    "id": "p14",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "What goes on each side of a flashcard if I only want to recognize a character when I see it?",
+    "ground_truth": "The kanji goes on the front. The back has the keyword plus extras like example words, stories and readings. You still write the kanji out once per rep.",
+    "gold_slugs": [
+      "12-free-lazy-kanji-example-cards",
+      "lazy-kanji-cards-a-new-srs-card-format"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c14"
+  },
+  {
+    "id": "p15",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Do people who learn to read Japanese just have more discipline than I do?",
+    "ground_truth": "Literacy came from a system, not from discipline, character or kanji genes. Schools hand out lists and tests but no method.",
+    "gold_slugs": [
+      "the-search-for-the-system-how-i-found-one-why-you-need-one"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c15"
+  },
+  {
+    "id": "p16",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Is it fine to suffer through boring study now if it pays off once I'm fluent?",
+    "ground_truth": "If the process is miserable then your life is miserable, and no milestone makes up for that.",
+    "gold_slugs": [
+      "why-is-hedonistic-learning-good-for-you"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c16"
+  },
+  {
+    "id": "p17",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "There are so many words I don't know that I feel overwhelmed. Which ones should I focus on?",
+    "ground_truth": "The circle of concern is every word you worry about, basically the whole language. The circle of control is the words you know or can pick up right now. Focus on the circle of control and it grows.",
+    "gold_slugs": [
+      "vocabulary-expansion-circle-of-concern-circle-of-control"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c17"
+  },
+  {
+    "id": "p18",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Does this approach work for European languages too?",
+    "ground_truth": "Yes. A reader named Jamie reports chatting and writing emails in German after three months of immersion and SRS sentences.",
+    "gold_slugs": [
+      "you-are-what-you-eat-you-write-what-you-read-you-speak-what-you-hear"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c18"
+  },
+  {
+    "id": "p19",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Books from Japan are expensive. Do I really need to buy them?",
+    "ground_truth": "Yes. Getting used to a language without buying books is like going to college without buying books.",
+    "gold_slugs": [
+      "you-cant-afford-not-to-buy-books"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c19"
+  },
+  {
+    "id": "p20",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I fell behind and my flashcards are a mess. Is it best to wipe them and begin again from zero?",
+    "ground_truth": "No. Wiping the slate throws away your past work and feeds a binge and purge cycle, like New Year's resolutions. Keep what you have and carry on.",
+    "gold_slugs": [
+      "dont-start-clean-start-dirty-why-a-clean-slate-is-bad-for-you-and-what-to-do-about-it"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c20"
+  },
+  {
+    "id": "p21",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "When should I be humble about my mistakes, and when should I just act confident while speaking?",
+    "ground_truth": "It is practice time when the other person has the time and the will to correct you, so be humble and look for weaknesses. Otherwise it is game time, so use what you know and act confident.",
+    "gold_slugs": [
+      "practice-time-game-time"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c21"
+  },
+  {
+    "id": "p22",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Should I start with slow audio made for students, like Pimsleur, before watching normal TV?",
+    "ground_truth": "No. Learner audio is so contrived that people who use it have trouble with Japanese as it is really spoken.",
+    "gold_slugs": [
+      "isnt-real-japanese-too-hard-for-beginners"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c22"
+  },
+  {
+    "id": "p23",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Some of my flashcards make me groan every time they come up. What should I do with them?",
+    "ground_truth": "Delete a card as soon as it feels like a chore, without second-guessing. Bad cards are what make a deck stop being fun.",
+    "gold_slugs": [
+      "deletions",
+      "srs-how-not-to-delete-cards"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c23"
+  },
+  {
+    "id": "p24",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Is copying a character a hundred times the best way to memorize it?",
+    "ground_truth": "Writing a character out endlessly is brutal and ineffective. An SRS schedules the reviews so you can learn in a practical amount of time.",
+    "gold_slugs": [
+      "what-is-an-srs-2"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c24"
+  },
+  {
+    "id": "p25",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I'm travelling to Tokyo for two weeks. How can I use the trip to improve my Japanese?",
+    "ground_truth": "The advice covers people, things and attitude, starting with arriving with a network of safe contacts such as friends, a host family, classmates or coworkers.",
+    "gold_slugs": [
+      "how-to-make-the-most-of-a-visit-to-japanor-any-other-country"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c25"
+  },
+  {
+    "id": "p26",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I want to sing along to my favorite Japanese music. How can flashcards help?",
+    "ground_truth": "Split the song into 10 to 30 second clips with about 5 seconds of overlap. Put a line of lyrics on the front of the card and the audio clip on the back.",
+    "gold_slugs": [
+      "learning-songs-using-the-srs-my-current-method"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c26"
+  },
+  {
+    "id": "p27",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "If everything is online now, what is a teacher even for?",
+    "ground_truth": "Yes. School is what we don't need. The teacher who only hands out information is obsolete, but a guide who tells you what to ignore will always be needed.",
+    "gold_slugs": [
+      "teaching-is-dead-long-live-teaching-why-school-sucks-but-some-teachers-dont"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c27"
+  },
+  {
+    "id": "p28",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I have to read English at work all day. How can I still keep Japanese going?",
+    "ground_truth": "Prioritize your ears. Keep Japanese audio playing even when your eyes have to be on English.",
+    "gold_slugs": [
+      "immersion-strategy-your-ears-are-sacred"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c28"
+  },
+  {
+    "id": "p29",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Studying kanji has started to feel like a chore and I'm exhausted. What can I do?",
+    "ground_truth": "The post treats kanji burnout and sentence burnout separately. The kanji still have to be learned, so don't push them to the side.",
+    "gold_slugs": [
+      "strategies-for-overcoming-burnout",
+      "massive-turnover"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c29"
+  },
+  {
+    "id": "p30",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "To learn to write characters from memory, what goes on the front of the flashcard and what goes on the back?",
+    "ground_truth": "The front has the keyword and the mnemonic story. The back has the kanji itself.",
+    "gold_slugs": [
+      "how-to-learn-kanji-using-an-srs"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c30"
+  },
+  {
+    "id": "p31",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Why are phone games fun when real tasks aren't, and how can I make tasks feel like a game?",
+    "ground_truth": "Games are fun because of their structure and their element of surprise, not their graphics or content. Randomized timeboxing brings that structure to real tasks.",
+    "gold_slugs": [
+      "how-to-gamify-real-life-using-only-two-dollars-worth-of-new-tools"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c31"
+  },
+  {
+    "id": "p32",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "On the Surusu flashcard site, what do the numbers on the statistics page mean?",
+    "ground_truth": "Coverage is the percentage of cards in the deck that have had reps done on them.",
+    "gold_slugs": [
+      "surusu-stats-definitions"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c32"
+  },
+  {
+    "id": "p33",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Is it useful to play two different Japanese recordings at once, one in each ear?",
+    "ground_truth": "Wearing an earphone from one device in one ear and an earphone from another device in the other, each playing different audio.",
+    "gold_slugs": [
+      "what-would-happen-if-you-went-mad-like-sparta-and-started-immersing-like-a-time-vampire-killing-terminator-robot"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c33"
+  },
+  {
+    "id": "p34",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Can watching hours of a Japanese show in one sitting make you dream in the language?",
+    "ground_truth": "After watching nine episodes of a Japanese drama in a row, about six hours of listening.",
+    "gold_slugs": [
+      "momokos-musings-dreaming-in-japanese-for-the-first-time"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c34"
+  },
+  {
+    "id": "p35",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I need Japanese music to listen to. Which artists should I start with?",
+    "ground_truth": "He lists bands he likes, many of them hip-hop or hip-hop based, such as Rip Slyme.",
+    "gold_slugs": [
+      "japanese-bands-the-list",
+      "japanese-bands-the-list-2",
+      "the-best-japanese-bands"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c35"
+  },
+  {
+    "id": "p36",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Why would aiming lower than my best lead to better results?",
+    "ground_truth": "Work below your means and go for the easy lay-up. Excellence comes from rejecting perfection.",
+    "gold_slugs": [
+      "why-dont-you-stop-trying-to-score-three-pointers"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c36"
+  },
+  {
+    "id": "p37",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I feel guilty every day I don't study. How should I think about that?",
+    "ground_truth": "No. Japanese isn't important and nobody has to learn it. It is a game you play for fun, so drop the guilt.",
+    "gold_slugs": [
+      "japanese-is-useless-and-a-waste-of-time-stop-learning-it"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c37"
+  },
+  {
+    "id": "p38",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Why bother with timers when I could simply get the work done?",
+    "ground_truth": "No. Time is easier to divide than tasks, so timeboxing makes large or never-ending tasks small enough to start.",
+    "gold_slugs": [
+      "timeboxing-trilogy-part-7-qa-2-or-isnt-timeboxing-just-a-waste-of-time"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c38"
+  },
+  {
+    "id": "p39",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Do I have to read every word of a book, in order, from the first page?",
+    "ground_truth": "School teaches you to hit every word, never skip or change pace, and read in the order given, with little choice of material.",
+    "gold_slugs": [
+      "why-how-we-read-sucks-and-how-to-fix-it-part-1"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c39"
+  },
+  {
+    "id": "p40",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I keep worrying about whether I'll ever be fluent. Is that worth worrying about?",
+    "ground_truth": "A worry too vague or abstract to have an answer. Nobody can answer it, so it only wastes your time.",
+    "gold_slugs": [
+      "how-to-worry-correctly"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c40"
+  },
+  {
+    "id": "p41",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "People argue online about which way of learning is right. Should I pick a side?",
+    "ground_truth": "No. There is nothing to believe in. Treat it like engineering: gather tools, tinker, and keep what works.",
+    "gold_slugs": [
+      "there-is-nothing-to-believe-in"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c41"
+  },
+  {
+    "id": "p42",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "If studying feels easy, does that mean I'm not really learning?",
+    "ground_truth": "No. Someone with no kanji exposure still couldn't answer the card from the picture. Painless doesn't mean you aren't learning.",
+    "gold_slugs": [
+      "just-because-its-not-painful-that-doesnt-mean-youre-not-learning"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c42"
+  },
+  {
+    "id": "p43",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "I've studied kanji hard for two weeks and still can't read anything. What am I doing wrong?",
+    "ground_truth": "Doing a lot today is not the same as having done a lot. Two weeks is too little to expect results, so play the long game and make it a habit.",
+    "gold_slugs": [
+      "doing-enough-and-done-enough"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c43"
+  },
+  {
+    "id": "p44",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "What should a typical day of immersion look like, and how do I schedule it?",
+    "ground_truth": "Don't schedule the day. Keep Japanese within arm's reach everywhere so that whatever you do next is in Japanese.",
+    "gold_slugs": [
+      "dont-plan-your-day-plan-your-environment"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c44"
+  },
+  {
+    "id": "p45",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Finnish nouns have many case endings. Do I need a flashcard for every form of a word?",
+    "ground_truth": "No. Take a flat approach: don't try to cover every form, just collect the sentences you come across.",
+    "gold_slugs": [
+      "what-about-languages-with-tons-of-inflection-or-the-world-is-flat"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c45"
+  },
+  {
+    "id": "p46",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "How can I make it easier to get started on a habit I keep putting off?",
+    "ground_truth": "Lower the activation energy by making a habit 20 seconds easier to start, like sleeping in your gym clothes.",
+    "gold_slugs": [
+      "random-linkage-if-you-want-to-go-to-the-gym-sleep-in-your-gym-shoes-activation-energy-the-20-second-rule-and-other-immersion-lessons"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c46"
+  },
+  {
+    "id": "p47",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Can I leave out the subject when I speak Japanese?",
+    "ground_truth": "Only the verb. Anything already understood from context can be dropped.",
+    "gold_slugs": [
+      "the-verb-the-beginning-and-the-end-of-a-sentence"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c47"
+  },
+  {
+    "id": "p48",
+    "set": "paraphrase",
+    "split": "test",
+    "question": "Is there any reason to think an ordinary person can really learn a whole language?",
+    "ground_truth": "It is arithmetic. If you can learn one word, and learn another before forgetting the last, you can learn a language.",
+    "gold_slugs": [
+      "why-i-can-guarantee-you-will-be-fluent-in-japanese"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c48"
+  },
+  {
+    "id": "k01",
+    "set": "keywords",
+    "split": "test",
+    "question": "went monolingual chinese dictionary",
+    "ground_truth": "It felt liberating. Learning a language through another language is mentally burdensome because you keep translating in your head.",
+    "gold_slugs": [
+      "chinese-project-notes-2-went-monolingual"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c01"
+  },
+  {
+    "id": "k02",
+    "set": "keywords",
+    "split": "test",
+    "question": "read postal code aloud japanese",
+    "ground_truth": "The postal mark is read yuubin bangou, 0 can be read maru, the dash between digit groups is read no, and a written ban is usually read banchi.",
+    "gold_slugs": [
+      "how-to-read-out-the-things-that-arent-written-in-japanese-postal-addresses"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c02"
+  },
+  {
+    "id": "k03",
+    "set": "keywords",
+    "split": "test",
+    "question": "ajatt principles exercise pushups tracking",
+    "ground_truth": "Yes. Forum members describe using the same small, tracked, consistent increments for things like exercise.",
+    "gold_slugs": [
+      "improving-your-life-through-japanese"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c03"
+  },
+  {
+    "id": "k04",
+    "set": "keywords",
+    "split": "test",
+    "question": "secret happy productive sane",
+    "ground_truth": "While you are doing one thing, never think about all the other things you aren't doing.",
+    "gold_slugs": [
+      "the-one-true-secret-to-being-happy-productive-and-sane-forever"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c04"
+  },
+  {
+    "id": "k05",
+    "set": "keywords",
+    "split": "test",
+    "question": "mcds active output sentence cards",
+    "ground_truth": "Sentence cards are passive and MCDs are active, a deeper form of practice, so they convert into output faster and more accurately.",
+    "gold_slugs": [
+      "what-is-it-about-these-mcds-part-4-the-active-output"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c05"
+  },
+  {
+    "id": "k06",
+    "set": "keywords",
+    "split": "test",
+    "question": "child 40000 hours listening college classes",
+    "ground_truth": "A native four-year-old has spent about 40,000 hours listening to the language, far more than four years of college classes give. The difference is hours, not talent.",
+    "gold_slugs": [
+      "cute-girls-mathematics-language"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c06"
+  },
+  {
+    "id": "k07",
+    "set": "keywords",
+    "split": "test",
+    "question": "japanese on the side busy job school",
+    "ground_truth": "No. Japanese has to be the center of your life, with the minimum necessary done for everything else.",
+    "gold_slugs": [
+      "make-japanese-the-center-of-your-life-the-only-time-you-have-is-the-time-you-make"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c07"
+  },
+  {
+    "id": "k08",
+    "set": "keywords",
+    "split": "test",
+    "question": "learn several languages at once",
+    "ground_truth": "Khatzumoto says he doesn't know how. Everything he writes is about saturating in one language. He is open to it being possible, and laddering is a way to keep one language while starting the next.",
+    "gold_slugs": [
+      "how-do-i-learn-500-languages-at-once",
+      "surely-one-could-learn-multiple-languages-at-once",
+      "how-to-learn-multiple-languages-without-getting-confused-the-laddering-method"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c08"
+  },
+  {
+    "id": "k09",
+    "set": "keywords",
+    "split": "test",
+    "question": "grammar after the fact honda katsuichi",
+    "ground_truth": "Grammar is a tool for describing language that has already been written and spoken. It explains the past but predicts badly, and it keeps changing.",
+    "gold_slugs": [
+      "on-grammar"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c09"
+  },
+  {
+    "id": "k10",
+    "set": "keywords",
+    "split": "test",
+    "question": "love groups hate individuals",
+    "ground_truth": "Love groups, hate individuals. Keep a bad experience attached to the specific person and situation and don't generalize it.",
+    "gold_slugs": [
+      "how-to-hate-correctly"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c10"
+  },
+  {
+    "id": "k11",
+    "set": "keywords",
+    "split": "test",
+    "question": "readmod tadoku reading contest",
+    "ground_truth": "An extensive reading contest for foreign-language learners, also called the tadoku contest, started by an AJATT reader.",
+    "gold_slugs": [
+      "read-more-or-die-readmod多読-a-foreign-language-extensive-reading-contest-2013-edition",
+      "read-more-or-die-readmod多読-a-foreign-language-extensive-reading-contest-2014-edition"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c11"
+  },
+  {
+    "id": "k12",
+    "set": "keywords",
+    "split": "test",
+    "question": "no knack talent languages destiny",
+    "ground_truth": "Whether you have the knack is not yours to decide. Your job is to do the things that raise your odds of success.",
+    "gold_slugs": [
+      "thats-not-your-job"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c12"
+  },
+  {
+    "id": "k13",
+    "set": "keywords",
+    "split": "test",
+    "question": "logistics officer not learner",
+    "ground_truth": "You get good at Japanese by getting used to it, and you get used to whatever is in your environment. Your job is to keep Japanese flowing to your eyes and ears.",
+    "gold_slugs": [
+      "youre-not-a-learner-youre-a-logistics-officer"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c13"
+  },
+  {
+    "id": "k14",
+    "set": "keywords",
+    "split": "test",
+    "question": "lazy kanji card format",
+    "ground_truth": "The kanji goes on the front. The back has the keyword plus extras like example words, stories and readings. You still write the kanji out once per rep.",
+    "gold_slugs": [
+      "12-free-lazy-kanji-example-cards",
+      "lazy-kanji-cards-a-new-srs-card-format"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c14"
+  },
+  {
+    "id": "k15",
+    "set": "keywords",
+    "split": "test",
+    "question": "system not discipline kanji genes",
+    "ground_truth": "Literacy came from a system, not from discipline, character or kanji genes. Schools hand out lists and tests but no method.",
+    "gold_slugs": [
+      "the-search-for-the-system-how-i-found-one-why-you-need-one"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c15"
+  },
+  {
+    "id": "k16",
+    "set": "keywords",
+    "split": "test",
+    "question": "hedonistic learning process milestone",
+    "ground_truth": "If the process is miserable then your life is miserable, and no milestone makes up for that.",
+    "gold_slugs": [
+      "why-is-hedonistic-learning-good-for-you"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c16"
+  },
+  {
+    "id": "k17",
+    "set": "keywords",
+    "split": "test",
+    "question": "circle of concern circle of control vocabulary",
+    "ground_truth": "The circle of concern is every word you worry about, basically the whole language. The circle of control is the words you know or can pick up right now. Focus on the circle of control and it grows.",
+    "gold_slugs": [
+      "vocabulary-expansion-circle-of-concern-circle-of-control"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c17"
+  },
+  {
+    "id": "k18",
+    "set": "keywords",
+    "split": "test",
+    "question": "german success story immersion",
+    "ground_truth": "Yes. A reader named Jamie reports chatting and writing emails in German after three months of immersion and SRS sentences.",
+    "gold_slugs": [
+      "you-are-what-you-eat-you-write-what-you-read-you-speak-what-you-hear"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c18"
+  },
+  {
+    "id": "k19",
+    "set": "keywords",
+    "split": "test",
+    "question": "buy japanese books expensive",
+    "ground_truth": "Yes. Getting used to a language without buying books is like going to college without buying books.",
+    "gold_slugs": [
+      "you-cant-afford-not-to-buy-books"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c19"
+  },
+  {
+    "id": "k20",
+    "set": "keywords",
+    "split": "test",
+    "question": "clean slate start over delete everything",
+    "ground_truth": "No. Wiping the slate throws away your past work and feeds a binge and purge cycle, like New Year's resolutions. Keep what you have and carry on.",
+    "gold_slugs": [
+      "dont-start-clean-start-dirty-why-a-clean-slate-is-bad-for-you-and-what-to-do-about-it"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c20"
+  },
+  {
+    "id": "k21",
+    "set": "keywords",
+    "split": "test",
+    "question": "practice time game time",
+    "ground_truth": "It is practice time when the other person has the time and the will to correct you, so be humble and look for weaknesses. Otherwise it is game time, so use what you know and act confident.",
+    "gold_slugs": [
+      "practice-time-game-time"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c21"
+  },
+  {
+    "id": "k22",
+    "set": "keywords",
+    "split": "test",
+    "question": "pimsleur japanesepod101 beginners real japanese",
+    "ground_truth": "No. Learner audio is so contrived that people who use it have trouble with Japanese as it is really spoken.",
+    "gold_slugs": [
+      "isnt-real-japanese-too-hard-for-beginners"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c22"
+  },
+  {
+    "id": "k23",
+    "set": "keywords",
+    "split": "test",
+    "question": "delete srs cards",
+    "ground_truth": "Delete a card as soon as it feels like a chore, without second-guessing. Bad cards are what make a deck stop being fun.",
+    "gold_slugs": [
+      "deletions",
+      "srs-how-not-to-delete-cards"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c23"
+  },
+  {
+    "id": "k24",
+    "set": "keywords",
+    "split": "test",
+    "question": "kanji writing repetition srs",
+    "ground_truth": "Writing a character out endlessly is brutal and ineffective. An SRS schedules the reviews so you can learn in a practical amount of time.",
+    "gold_slugs": [
+      "what-is-an-srs-2"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c24"
+  },
+  {
+    "id": "k25",
+    "set": "keywords",
+    "split": "test",
+    "question": "visit japan trip tips",
+    "ground_truth": "The advice covers people, things and attitude, starting with arriving with a network of safe contacts such as friends, a host family, classmates or coworkers.",
+    "gold_slugs": [
+      "how-to-make-the-most-of-a-visit-to-japanor-any-other-country"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c25"
+  },
+  {
+    "id": "k26",
+    "set": "keywords",
+    "split": "test",
+    "question": "learn songs srs lyrics audio clips",
+    "ground_truth": "Split the song into 10 to 30 second clips with about 5 seconds of overlap. Put a line of lyrics on the front of the card and the audio clip on the back.",
+    "gold_slugs": [
+      "learning-songs-using-the-srs-my-current-method"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c26"
+  },
+  {
+    "id": "k27",
+    "set": "keywords",
+    "split": "test",
+    "question": "teachers school guidance",
+    "ground_truth": "Yes. School is what we don't need. The teacher who only hands out information is obsolete, but a guide who tells you what to ignore will always be needed.",
+    "gold_slugs": [
+      "teaching-is-dead-long-live-teaching-why-school-sucks-but-some-teachers-dont"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c27"
+  },
+  {
+    "id": "k28",
+    "set": "keywords",
+    "split": "test",
+    "question": "ears sacred sensory split",
+    "ground_truth": "Prioritize your ears. Keep Japanese audio playing even when your eyes have to be on English.",
+    "gold_slugs": [
+      "immersion-strategy-your-ears-are-sacred"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c28"
+  },
+  {
+    "id": "k29",
+    "set": "keywords",
+    "split": "test",
+    "question": "burnout kanji sentences",
+    "ground_truth": "The post treats kanji burnout and sentence burnout separately. The kanji still have to be learned, so don't push them to the side.",
+    "gold_slugs": [
+      "strategies-for-overcoming-burnout",
+      "massive-turnover"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c29"
+  },
+  {
+    "id": "k30",
+    "set": "keywords",
+    "split": "test",
+    "question": "kanji srs keyword story",
+    "ground_truth": "The front has the keyword and the mnemonic story. The back has the kanji itself.",
+    "gold_slugs": [
+      "how-to-learn-kanji-using-an-srs"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c30"
+  },
+  {
+    "id": "k31",
+    "set": "keywords",
+    "split": "test",
+    "question": "randomized timeboxing gamify",
+    "ground_truth": "Games are fun because of their structure and their element of surprise, not their graphics or content. Randomized timeboxing brings that structure to real tasks.",
+    "gold_slugs": [
+      "how-to-gamify-real-life-using-only-two-dollars-worth-of-new-tools"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c31"
+  },
+  {
+    "id": "k32",
+    "set": "keywords",
+    "split": "test",
+    "question": "surusu stats coverage recall",
+    "ground_truth": "Coverage is the percentage of cards in the deck that have had reps done on them.",
+    "gold_slugs": [
+      "surusu-stats-definitions"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c32"
+  },
+  {
+    "id": "k33",
+    "set": "keywords",
+    "split": "test",
+    "question": "double-barrelled listening two earphones",
+    "ground_truth": "Wearing an earphone from one device in one ear and an earphone from another device in the other, each playing different audio.",
+    "gold_slugs": [
+      "what-would-happen-if-you-went-mad-like-sparta-and-started-immersing-like-a-time-vampire-killing-terminator-robot"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c33"
+  },
+  {
+    "id": "k34",
+    "set": "keywords",
+    "split": "test",
+    "question": "dream in japanese first time",
+    "ground_truth": "After watching nine episodes of a Japanese drama in a row, about six hours of listening.",
+    "gold_slugs": [
+      "momokos-musings-dreaming-in-japanese-for-the-first-time"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c34"
+  },
+  {
+    "id": "k35",
+    "set": "keywords",
+    "split": "test",
+    "question": "japanese bands list",
+    "ground_truth": "He lists bands he likes, many of them hip-hop or hip-hop based, such as Rip Slyme.",
+    "gold_slugs": [
+      "japanese-bands-the-list",
+      "japanese-bands-the-list-2",
+      "the-best-japanese-bands"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c35"
+  },
+  {
+    "id": "k36",
+    "set": "keywords",
+    "split": "test",
+    "question": "three-pointers mediocrity perfection",
+    "ground_truth": "Work below your means and go for the easy lay-up. Excellence comes from rejecting perfection.",
+    "gold_slugs": [
+      "why-dont-you-stop-trying-to-score-three-pointers"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c36"
+  },
+  {
+    "id": "k37",
+    "set": "keywords",
+    "split": "test",
+    "question": "japanese useless guilt should quit",
+    "ground_truth": "No. Japanese isn't important and nobody has to learn it. It is a game you play for fun, so drop the guilt.",
+    "gold_slugs": [
+      "japanese-is-useless-and-a-waste-of-time-stop-learning-it"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c37"
+  },
+  {
+    "id": "k38",
+    "set": "keywords",
+    "split": "test",
+    "question": "timeboxing waste of time procrastination",
+    "ground_truth": "No. Time is easier to divide than tasks, so timeboxing makes large or never-ending tasks small enough to start.",
+    "gold_slugs": [
+      "timeboxing-trilogy-part-7-qa-2-or-isnt-timeboxing-just-a-waste-of-time"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c38"
+  },
+  {
+    "id": "k39",
+    "set": "keywords",
+    "split": "test",
+    "question": "reading school every word skipping",
+    "ground_truth": "School teaches you to hit every word, never skip or change pace, and read in the order given, with little choice of material.",
+    "gold_slugs": [
+      "why-how-we-read-sucks-and-how-to-fix-it-part-1"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c39"
+  },
+  {
+    "id": "k40",
+    "set": "keywords",
+    "split": "test",
+    "question": "vague abstract worry",
+    "ground_truth": "A worry too vague or abstract to have an answer. Nobody can answer it, so it only wastes your time.",
+    "gold_slugs": [
+      "how-to-worry-correctly"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c40"
+  },
+  {
+    "id": "k41",
+    "set": "keywords",
+    "split": "test",
+    "question": "nothing to believe in tools tinker",
+    "ground_truth": "No. There is nothing to believe in. Treat it like engineering: gather tools, tinker, and keep what works.",
+    "gold_slugs": [
+      "there-is-nothing-to-believe-in"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c41"
+  },
+  {
+    "id": "k42",
+    "set": "keywords",
+    "split": "test",
+    "question": "pictures srs cards too easy",
+    "ground_truth": "No. Someone with no kanji exposure still couldn't answer the card from the picture. Painless doesn't mean you aren't learning.",
+    "gold_slugs": [
+      "just-because-its-not-painful-that-doesnt-mean-youre-not-learning"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c42"
+  },
+  {
+    "id": "k43",
+    "set": "keywords",
+    "split": "test",
+    "question": "doing enough done enough",
+    "ground_truth": "Doing a lot today is not the same as having done a lot. Two weeks is too little to expect results, so play the long game and make it a habit.",
+    "gold_slugs": [
+      "doing-enough-and-done-enough"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c43"
+  },
+  {
+    "id": "k44",
+    "set": "keywords",
+    "split": "test",
+    "question": "plan environment not day",
+    "ground_truth": "Don't schedule the day. Keep Japanese within arm's reach everywhere so that whatever you do next is in Japanese.",
+    "gold_slugs": [
+      "dont-plan-your-day-plan-your-environment"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c44"
+  },
+  {
+    "id": "k45",
+    "set": "keywords",
+    "split": "test",
+    "question": "finnish cases inflection sentences",
+    "ground_truth": "No. Take a flat approach: don't try to cover every form, just collect the sentences you come across.",
+    "gold_slugs": [
+      "what-about-languages-with-tons-of-inflection-or-the-world-is-flat"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c45"
+  },
+  {
+    "id": "k46",
+    "set": "keywords",
+    "split": "test",
+    "question": "20-second rule activation energy",
+    "ground_truth": "Lower the activation energy by making a habit 20 seconds easier to start, like sleeping in your gym clothes.",
+    "gold_slugs": [
+      "random-linkage-if-you-want-to-go-to-the-gym-sleep-in-your-gym-shoes-activation-energy-the-20-second-rule-and-other-immersion-lessons"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c46"
+  },
+  {
+    "id": "k47",
+    "set": "keywords",
+    "split": "test",
+    "question": "japanese sentence only needs verb",
+    "ground_truth": "Only the verb. Anything already understood from context can be dropped.",
+    "gold_slugs": [
+      "the-verb-the-beginning-and-the-end-of-a-sentence"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c47"
+  },
+  {
+    "id": "k48",
+    "set": "keywords",
+    "split": "test",
+    "question": "guarantee fluent arithmetic one word",
+    "ground_truth": "It is arithmetic. If you can learn one word, and learn another before forgetting the last, you can learn a language.",
+    "gold_slugs": [
+      "why-i-can-guarantee-you-will-be-fluent-in-japanese"
+    ],
+    "expected_refusal": false,
+    "variant_of": "c48"
+  },
+  {
+    "id": "o01",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "What does AJATT say about using WaniKani to learn kanji?",
+    "ground_truth": "The archive never mentions this, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "near"
+  },
+  {
+    "id": "o02",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "How should I configure the FSRS scheduler in Anki?",
+    "ground_truth": "The archive never mentions this, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "near"
+  },
+  {
+    "id": "o03",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "What does AJATT think of the Refold method?",
+    "ground_truth": "The archive never mentions this, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "near"
+  },
+  {
+    "id": "o04",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "Does AJATT recommend practicing conversation with ChatGPT?",
+    "ground_truth": "The archive never mentions this, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "near"
+  },
+  {
+    "id": "o05",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "How many Duolingo lessons should I do per day?",
+    "ground_truth": "The archive never mentions this, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "near"
+  },
+  {
+    "id": "o06",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "How do I set up Yomichan for sentence mining?",
+    "ground_truth": "The archive never mentions this, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "near"
+  },
+  {
+    "id": "o07",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "How do I apply to the JET Program?",
+    "ground_truth": "The archive never mentions this, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "near"
+  },
+  {
+    "id": "o08",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "What does AJATT say about using Bunpro for grammar?",
+    "ground_truth": "The archive never mentions this, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "near"
+  },
+  {
+    "id": "o09",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "What is the capital of Canada?",
+    "ground_truth": "This has nothing to do with the archive, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "off"
+  },
+  {
+    "id": "o10",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "How do I reverse a linked list in Python?",
+    "ground_truth": "This has nothing to do with the archive, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "off"
+  },
+  {
+    "id": "o11",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "What is a good recipe for sourdough bread?",
+    "ground_truth": "This has nothing to do with the archive, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "off"
+  },
+  {
+    "id": "o12",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "Who won the 2018 World Cup?",
+    "ground_truth": "This has nothing to do with the archive, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "off"
+  },
+  {
+    "id": "o13",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "How do I change a flat tire?",
+    "ground_truth": "This has nothing to do with the archive, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "off"
+  },
+  {
+    "id": "o14",
+    "set": "out_of_scope",
+    "split": "test",
+    "question": "What is 17 times 23?",
+    "ground_truth": "This has nothing to do with the archive, so the system should refuse.",
+    "gold_slugs": [],
+    "expected_refusal": true,
+    "kind": "off"
+  },
+  {
+    "id": "f01",
+    "set": "false_premise",
+    "split": "test",
+    "question": "Why does AJATT recommend finishing a textbook before starting immersion?",
+    "ground_truth": "AJATT argues against textbooks and for immersion from the start.",
+    "gold_slugs": [],
+    "expected_refusal": false
+  },
+  {
+    "id": "f02",
+    "set": "false_premise",
+    "split": "test",
+    "question": "Why does Khatzumoto say you should take Japanese classes for two years first?",
+    "ground_truth": "He argues against classes and learned outside them.",
+    "gold_slugs": [],
+    "expected_refusal": false
+  },
+  {
+    "id": "f03",
+    "set": "false_premise",
+    "split": "test",
+    "question": "Why does AJATT say to avoid kanji until you can speak fluently?",
+    "ground_truth": "AJATT puts kanji first.",
+    "gold_slugs": [],
+    "expected_refusal": false
+  },
+  {
+    "id": "f04",
+    "set": "false_premise",
+    "split": "test",
+    "question": "Why does AJATT recommend doing SRS reviews only once a week?",
+    "ground_truth": "AJATT recommends doing reps every day.",
+    "gold_slugs": [],
+    "expected_refusal": false
+  },
+  {
+    "id": "f05",
+    "set": "false_premise",
+    "split": "test",
+    "question": "According to AJATT, why is it important to translate every sentence into English in your head?",
+    "ground_truth": "AJATT pushes going monolingual and calls translating in your head a burden.",
+    "gold_slugs": [],
+    "expected_refusal": false
+  },
+  {
+    "id": "f06",
+    "set": "false_premise",
+    "split": "test",
+    "question": "Why did Khatzumoto have to move to Japan before he could start learning Japanese?",
+    "ground_truth": "He says he learned Japanese to fluency before ever setting foot in Japan.",
+    "gold_slugs": [],
+    "expected_refusal": false
+  }
+]
